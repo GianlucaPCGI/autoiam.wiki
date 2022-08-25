@@ -1,9 +1,9 @@
 ## Synthèse générale
-Le processus de traitement d'une arrivée dans une organisation peut être automatisé de système RH à l'AD.
+Le processus de traitement d'une arrivée dans une organisation peut être automatisé de système RH à l'AD. POC simple qui démontre l’automatisation de l’arrivée des employés dans un système client. La création d’un utilisateur dans une base de données RH est suivie de la création d’un utilisateur dans azure AD.
 
 ## Composants
- - Application RH (webapprh)
- - Server qui écoute pour créer un compte AD (serverad)
+ - Application RH (webapprh).
+ - Server qui écoute pour créer un compte AD (serverad).
 
 ### webapprh
  - Une application simple Nodejs qui représente le système RH. 
@@ -13,15 +13,16 @@ Le processus de traitement d'une arrivée dans une organisation peut être autom
 
 ### serverad
  - Une server web simple aussi Nodejs containerized avec docker.
- - Écoute pour le webhook. 
- - Exécute des shell script pour créer le compte AD avec le CLI azure ad
+ - Écoute pour le webhook sur 1 endpoint.
+ - Exécute des shell script pour créer le compte AD avec le CLI azure ad.
+ - Indépendant de l’application web.
 
 ### Comment Utiliser
  - webapprh
-  - `node index` va commencer l'app web
+  - Execute `node index` dans le dossier 'webapprh' pour commencer l'app web.
 
  - serverad
-  - `docker-compose up` va commencer le docker container du serverad
+  - Exécuter `docker-compose up` dans le dossier 'serverad' pour commencer le docker container du serverad.
 
  - Lancer une demande
-  - `curl -H "Content-Type: application/json" -d '{"nom": "nom", "prenom": "prenom", "statut": "stage", "numero": 12331, "username": "username"}' http://localhost:3000/create` va lancer la demande pour le POC
+  - Exécuter `curl -H "Content-Type: application/json" -d '{"nom": "nom", "prenom": "prenom", "statut": "stage", "numero": 12331, "username": "username"}' http://localhost:3000/create` pour lancer la demande dans le système RH. Cela déclenchera une automatisation sur le serverad pour créer un compte Azure AD.
