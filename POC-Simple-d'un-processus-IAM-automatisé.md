@@ -15,6 +15,7 @@ Le processus de traitement d'une arrivée dans une organisation peut être autom
  - Une server web simple aussi Nodejs containerized avec docker.
  - Écoute pour le webhook sur 1 endpoint.
  - Exécute des shell script pour créer le compte AD avec le CLI azure ad.
+ - L’utilisateur du conteneur docker doit avoir des privilèges pour créer/supprimer un utilisateur dans Azure AD.
  - Indépendant de l’application web.
 
 ### Comment Utiliser
