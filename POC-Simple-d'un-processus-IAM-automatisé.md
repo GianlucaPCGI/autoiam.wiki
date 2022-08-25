@@ -18,10 +18,10 @@ Le processus de traitement d'une arrivée dans une organisation peut être autom
  - Indépendant de l’application web.
 
 ### Comment Utiliser
- - webapprh
+ ###### webapprh
   - Execute `node index` dans le dossier 'webapprh' pour commencer l'app web.
 
- - serverad
+ ###### serverad
   - Exécuter `docker-compose up` dans le dossier 'serverad' pour commencer le docker container du serverad.
 
  - Lancer une demande
