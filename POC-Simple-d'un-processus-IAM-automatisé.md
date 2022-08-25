@@ -19,10 +19,11 @@ Le processus de traitement d'une arrivée dans une organisation peut être autom
 
 ### Comment Utiliser
  #### webapprh
-  - Execute `node index` dans le dossier 'webapprh' pour commencer l'app web.
+  - Execute `node index` dans le dossier _webapprh_ pour commencer l'app web.
 
  #### serverad
-  - Exécuter `docker-compose up` dans le dossier 'serverad' pour commencer le docker container du serverad.
+  - Exécuter `docker-compose up` dans le dossier _serverad_ pour commencer le docker container du serverad.
 
- - Lancer une demande
-  - Exécuter `curl -H "Content-Type: application/json" -d '{"nom": "nom", "prenom": "prenom", "statut": "stage", "numero": 12331, "username": "username"}' http://localhost:3000/create` pour lancer la demande dans le système RH. Cela déclenchera une automatisation sur le serverad pour créer un compte Azure AD.
+ #### Lancer une demande
+  - Configurer et exécuter la commande ci-dessous pour lancer la demande dans le système RH. Cela déclenchera une automatisation sur le serverad pour créer un compte Azure AD.
+  - `curl -H "Content-Type: application/json" -d '{"nom": "nom", "prenom": "prenom", "statut": "stage", "numero": 12331, "username": "username"}' http://localhost:3000/create`
