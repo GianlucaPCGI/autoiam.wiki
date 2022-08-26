@@ -27,4 +27,4 @@ Le processus de traitement d'une arrivée dans une organisation peut être autom
 
  #### Lancer une demande
   - Configurer et exécuter la commande ci-dessous pour lancer la demande dans le système RH. Cela déclenchera une automatisation sur le serverad pour créer un compte Azure AD.
-  - `curl -H "Content-Type: application/json" -d '{"nom": "nom", "prenom": "prenom", "statut": "stage", "numero": 12331, "username": "username"}' http://localhost:3000/create`
+  - `curl -H "Content-Type: application/json" -d '{"nom": "test", "prenom": "iamuser1", "statut": "stage", "numero": 12331, "username": "username"}' http://localhost:3000/create`
