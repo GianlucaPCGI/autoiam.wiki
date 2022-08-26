@@ -7,7 +7,7 @@ Le processus de traitement d'une arrivée dans une organisation peut être autom
 
 ### webapprh
  - Une application simple Nodejs qui représente le système RH. 
- - Il se connecte localement à une base de donnés mySQL.
+ - Il se connecte localement à une base de données mySQL.
  - Il a 1 endpoint pour créer un utilisateur dans la base de donnés.
  - Lorsqu'il crée l'utilisateur, il envoie un webhook au serveur AD.
 
