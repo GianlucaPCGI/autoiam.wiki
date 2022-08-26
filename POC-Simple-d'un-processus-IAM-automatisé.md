@@ -2,7 +2,7 @@
 Le processus de traitement d'une arrivée dans une organisation peut être automatisé de système RH à l'AD. POC simple qui démontre l’automatisation de l’arrivée des employés dans un système client. La création d’un utilisateur dans une base de données RH est suivie de la création d’un utilisateur dans azure AD.
 
 ## Composants
- - Application RH (webapprh).
+ - Application web RH (webapprh).
  - Server qui écoute pour créer un compte AD (serverad).
 
 ### webapprh
