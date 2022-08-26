@@ -1,5 +1,5 @@
 ## Synthèse générale
-Le processus de traitement d'une arrivée dans une organisation peut être automatisé de système RH à l'AD. POC simple qui démontre l’automatisation de l’arrivée des employés dans un système client. La création d’un utilisateur dans une base de données RH est suivie de la création d’un utilisateur dans azure AD.
+Le processus de traitement d'une arrivée dans une organisation peut être automatisé. POC simple qui démontre l’automatisation de l’arrivée des employés dans un établissement. La création d’un utilisateur dans une base de données RH est suivie de la création d’un utilisateur dans azure AD.
 
 ## Composants
  - Application web RH (webapprh).
