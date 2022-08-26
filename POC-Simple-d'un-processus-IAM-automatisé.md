@@ -8,12 +8,12 @@ Le processus de traitement d'une arrivée dans une organisation peut être autom
 ### webapprh
  - Une application simple Nodejs qui représente le système RH. 
  - Il se connecte localement à une base de données mySQL.
- - Il a 1 endpoint pour créer un utilisateur dans la base de donnés.
+ - Il a 1 endpoint pour créer un utilisateur dans la base de donnés. (/create)
  - Lorsqu'il crée l'utilisateur, il envoie un webhook au serveur AD.
 
 ### serverad
  - Une server web simple aussi Nodejs containerized avec docker.
- - Écoute pour le webhook sur 1 endpoint.
+ - Écoute pour le webhook sur 1 endpoint. (/createad)
  - Exécute des shell script pour créer le compte AD avec le CLI azure ad.
  - L’utilisateur du conteneur docker doit avoir des privilèges pour créer/supprimer un utilisateur dans Azure AD.
  - Indépendant de l’application web.
